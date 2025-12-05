@@ -1,0 +1,205 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Телеграм бот для сети пекарен - Лабораторная работа №1</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="container">
+                <ul>
+                    <li><a href="#about">О проекте</a></li>
+                    <li><a href="#team">Команда</a></li>
+                    <li><a href="#functions">Функции</a></li>
+                    <li><a href="#contacts">Контакты</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Герой-секция -->
+        <section id="hero">
+            <div class="container">
+                <h1>Телеграм бот для сети пекарен</h1>
+                <p>Автоматизированная система заказов и управления пекарней</p>
+                <div class="tech-stack">
+                    <span>Python</span>
+                    <span>Django</span>
+                    <span>SQLite</span>
+                    <span>Telegram API</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- О проекте -->
+        <section id="about">
+            <div class="container">
+                <h2>О проекте</h2>
+                <div class="content-grid">
+                    <div class="content-item">
+                        <h3>Концепция проекта</h3>
+                        <p>Разработка автоматизированной системы для оформления и управления заказами в сети пекарен через Telegram бота.</p>
+                    </div>
+                    <div class="content-item">
+                        <h3>Цели создания</h3>
+                        <ul>
+                            <li>Автоматизация процесса заказов</li>
+                            <li>Управление наличием товаров</li>
+                            <li>Онлайн-оплата и отслеживание заказов</li>
+                            <li>Персонализированные рекомендации</li>
+                        </ul>
+                    </div>
+                    <div class="content-item">
+                        <h3>Основные возможности</h3>
+                        <ul>
+                            <li>Просмотр каталога товаров</li>
+                            <li>Оформление заказов онлайн</li>
+                            <li>Система рекомендаций</li>
+                            <li>Управление для администраторов</li>
+                            <li>Отслеживание статуса заказа</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Команда -->
+        <section id="team">
+            <div class="container">
+                <h2>Наша команда</h2>
+                <div class="team-grid">
+                    <div class="team-member">
+                        <h3>Гайнанов А.А.</h3>
+                        <p class="role">Team Lead / Backend Developer</p>
+                        <p class="contacts">Контакты: gainanov@example.com</p>
+                        <p class="responsibilities">Архитектура системы, разработка API</p>
+                    </div>
+                    <div class="team-member">
+                        <h3>Косян А.М.</h3>
+                        <p class="role">Full-stack Developer</p>
+                        <p class="contacts">Контакты: kosyan@example.com</p>
+                        <p class="responsibilities">Интеграция с Telegram, бизнес-логика</p>
+                    </div>
+                    <div class="team-member">
+                        <h3>Педаш С.А.</h3>
+                        <p class="role">Backend Developer</p>
+                        <p class="contacts">Контакты: pedash@example.com</p>
+                        <p class="responsibilities">База данных, система оплаты</p>
+                    </div>
+                    <div class="team-member">
+                        <h3>Нагаев А.А.</h3>
+                        <p class="role">Frontend Developer</p>
+                        <p class="contacts">Контакты: nagaev@example.com</p>
+                        <p class="responsibilities">Интерфейсы, тестирование</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Функциональность -->
+        <section id="functions">
+            <div class="container">
+                <h2>Функциональные возможности</h2>
+                <div class="functions-grid">
+                    <div class="function-card">
+                        <h3>🤖 Telegram бот</h3>
+                        <p>Удобный интерфейс для заказов через популярный мессенджер</p>
+                    </div>
+                    <div class="function-card">
+                        <h3>🛒 Умная корзина</h3>
+                        <p>Добавление товаров, расчет стоимости, управление заказами</p>
+                    </div>
+                    <div class="function-card">
+                        <h3>💳 Онлайн-оплата</h3>
+                        <p>Безопасная оплата заказов через интегрированную систему</p>
+                    </div>
+                    <div class="function-card">
+                        <h3>📊 Система рекомендаций</h3>
+                        <p>Персонализированные предложения на основе истории заказов</p>
+                    </div>
+                    <div class="function-card">
+                        <h3>👨‍💼 Панель администратора</h3>
+                        <p>Управление товарами, заказами и пользователями</p>
+                    </div>
+                    <div class="function-card">
+                        <h3>📱 Отслеживание заказов</h3>
+                        <p>Реальное время статуса приготовления и доставки</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Технические детали -->
+        <section id="tech">
+            <div class="container">
+                <h2>Техническая реализация</h2>
+                <div class="tech-details">
+                    <div class="tech-section">
+                        <h3>Архитектура системы</h3>
+                        <ul>
+                            <li><strong>Backend:</strong> Python + Django</li>
+                            <li><strong>База данных:</strong> SQLite</li>
+                            <li><strong>Frontend:</strong> Telegram Bot API</li>
+                            <li><strong>Хостинг:</strong> Linux Debian + Apache</li>
+                        </ul>
+                    </div>
+                    <div class="tech-section">
+                        <h3>Основные сущности БД</h3>
+                        <ul>
+                            <li>Users (Пользователи)</li>
+                            <li>Products (Товары)</li>
+                            <li>Orders (Заказы)</li>
+                            <li>Payments (Платежи)</li>
+                            <li>Production_Logs (Производство)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Контакты -->
+        <section id="contacts">
+            <div class="container">
+                <h2>Контакты и информация</h2>
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <h3>Учебное заведение</h3>
+                        <p>
+                            Федеральное государственное бюджетное образовательное учреждение высшего образования<br>
+                            "Уфимский университет науки и технологий"
+                        </p>
+                    </div>
+                    <div class="contact-item">
+                        <h3>Группа</h3>
+                        <p>ПРО-437Б</p>
+                    </div>
+                    <div class="contact-item">
+                        <h3>Дисциплина</h3>
+                        <p>
+                            Лабораторная работа №1<br>
+                            "Система виртуализации. Система управления контентом."
+                        </p>
+                    </div>
+                    <div class="contact-item">
+                        <h3>Руководитель</h3>
+                        <p>Чернышев Е.С.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Телеграм бот для сети пекарен. Лабораторная работа №1. Все права защищены.</p>
+            <p>Разработано в соответствии с ГОСТ 34.602‑89</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
